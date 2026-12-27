@@ -17,4 +17,9 @@ Close that and type type "services.ms"c after Clicking on Windows + R.
 
 You should see the list of the services find Sysmain, on Starting type choose Deactivated and Click on Stop below then Ok.
 
+You should check as well some hidden files to delete from your pc
+Click on Windows + R then type "cleanmgr"
+Click on Clean the file systems, wait a bit.
+Select windows update, antivirus Microsoft Defende and click OK. 
+
 Should be better now !
