@@ -6,7 +6,7 @@ To do so :
 Click on Windows + R
 Type "%temp%"
 Then you will see your list of temporary files in File Explorer
-Select them all and delete them
+Select them all and delete them,
 Ignore when you got an alert this file is currently in use !
 
 You should as well check if the service sysmain is activated while you have an SSD disk.( which is useless )
